@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+models/
+png/
+code/firmware/lf_test

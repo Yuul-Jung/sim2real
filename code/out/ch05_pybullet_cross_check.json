@@ -1,0 +1,12 @@
+{
+ "01": "<?xml version=\"1.0\"?>\n<robot name=\"line_robot\">\n  <link name=\"chassis\">\n    <inertial><origin xyz=\"0.034 0 0.0072\"/><mass value=\"0.25\"/>\n      <inertia ixx=\"0.00014166666666666668\" iyy=\"0.00021666666666666668\" izz=\"0.0003416666666666667\" ixy=\"0\" ixz=\"0\" iyz=\"0\"/></inertial>\n    <collision><origin xyz=\"0.02 0 0.012\"/><geometry><box size=\"0.1 0.08 0.012\"/></geometry></collision>\n    <collision><origin xyz=\"0.055 0 0\"/> ...\n",
+ "02": "PyBullet 관절 수: 3  출발 자세: [ 0.     0.    -0.377]\n",
+ "03": "직진 끝(1 s): 바퀴 속도 MuJoCo 14.96/14.96  PyBullet 14.80/14.86 rad/s   위치 차이   4.4 mm\n굽이 끝(2 s): 바퀴 속도 MuJoCo  9.89/20.23  PyBullet 10.48/21.16 rad/s   위치 차이  72.5 mm\n마지막(3 s): 바퀴 속도 MuJoCo 17.95/17.95  PyBullet 17.63/17.72 rad/s   위치 차이 102.4 mm\n3초 뒤 방향 차이 = -5.2°\n",
+ "04": "MuJoCo   kp=40, kd=0.0, v0=0.9 진행  6.14 m  평균 오차   3.8 mm  이탈 -\nPyBullet kp=40, kd=0.0, v0=0.9 진행  6.29 m  평균 오차   4.3 mm  이탈 -\nMuJoCo   kp=10, kd=0.25, v0=0.8 진행  5.54 m  평균 오차  12.7 mm  이탈 -\nPyBullet kp=10, kd=0.25, v0=0.8 진행  5.70 m  평균 오차  14.5 mm  이탈 -\nMuJoCo   kp=6, kd=0.0, v0=0.6 진행  1.58 m  평균 오차  13.5 mm  이탈 예\nPyBullet kp=6, kd=0.0, v0=0.6 진행  4.33 m  평균 오차  13.7 mm  이탈 -\n",
+ "05": "",
+ "_figures": {
+  "05": [
+   "ch05_pybullet_cross_check_05_1"
+  ]
+ }
+}

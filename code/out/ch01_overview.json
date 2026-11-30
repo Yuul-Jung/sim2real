@@ -1,0 +1,12 @@
+{
+ "01": "Python     3.13.18\nNumPy      2.5.3\nSciPy      1.18.1\nMatplotlib 3.11.2\nMuJoCo     4.0.1\nPyBullet   API 202010061\n",
+ "02": "t = 0.0 s   높이 z =  10.00 cm\nt = 0.1 s   높이 z =   5.00 cm\nt = 0.2 s   높이 z =   1.80 cm\nt = 0.3 s   높이 z =   1.99 cm\nt = 0.4 s   높이 z =   1.99 cm\nt = 0.5 s   높이 z =   1.99 cm\n",
+ "03": "항목            시뮬레이터 → 가상 실기\nbody_mass                   0.25 → 0.31\nwheel_radius                0.02 → 0.0192\nwheel_friction               1.0 → 0.6\nR                           10.0 → 12.5\ndamping                   0.0002 → 0.0006\ndeadzone                     0.0 → 0.7\ngain_r                       1.0 → 0.92\nv_batt                       6.0 → 7.2\nlatency_steps                  0 → 3\nsensor_noise                0.01 → 0.04\nsensor_gain      (1, 1, 1, 1, 1) → (0.85, 1.0, 0.95, 1.1, 0.8)\nsensor_bias      (0, 0, 0, 0, 0) → (0.08, 0.03, 0.0, 0.05, 0.1)\n트랙 길이 = 3.53 m, 가장 급한 굽이 반지름 = 0.126 m\n",
+ "04": "시뮬레이터   진행  5.83 m   평균 선 오차  17.7 mm   이탈 아니오   주행 시간 11.99 s\n가상 실기   진행  1.59 m   평균 선 오차  14.2 mm   이탈 예   주행 시간 3.70 s\n",
+ "05": "",
+ "_figures": {
+  "05": [
+   "ch01_overview_05_1"
+  ]
+ }
+}
