@@ -4,7 +4,7 @@ from html import escape
 
 OUT = Path(__file__).resolve().parent.parent / 'figures'
 OUT.mkdir(exist_ok=True)
-INK, PUR, TEAL, YEL, LINE, SOFT, TSOFT, GRAY = '#15171C', '#4635B1', '#1F7A8C', '#FFD24A', '#9AA0A8', '#EDEAFA', '#E3F1F3', '#F5F5F2'
+INK, PUR, TEAL, YEL, LINE, SOFT, TSOFT, GRAY = '#15171C', '#B16935', '#1F7A8C', '#FFD24A', '#9AA0A8', '#FAF1EA', '#E3F1F3', '#F5F5F2'
 FONT = "IBM Plex Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif"
 MONO = "IBM Plex Mono, Consolas, monospace"
 

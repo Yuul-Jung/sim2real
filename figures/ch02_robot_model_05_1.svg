@@ -610,7 +610,7 @@ L 258.016134 227.447248
 L 260.732613 224.217553 
 L 262.04619 222.566167 
 L 262.04619 222.566167 
-" clip-path="url(#pbb15754c33)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4635b1; stroke-width: 2"/>
+" clip-path="url(#pbb15754c33)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #b16935; stroke-width: 2"/>
    </g>
    <g id="line2d_23">
     <defs>
@@ -680,7 +680,7 @@ L 107.983695 137.358563
      <path d="M 89.983695 151.542 
 L 98.983695 151.542 
 L 107.983695 151.542 
-" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #4635b1; stroke-width: 2"/>
+" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #b16935; stroke-width: 2"/>
     </g>
     <g id="text_15">
      <text style="font-size: 9px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="115.183695" y="154.692" transform="rotate(-0 115.183695 154.692)">MuJoCo 물리 (모터 가속·관성 포함)</text>

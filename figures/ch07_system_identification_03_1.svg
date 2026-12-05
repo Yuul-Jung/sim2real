@@ -857,7 +857,7 @@ L 519.258156 95.850625
 L 520.818475 97.462455 
 L 526.596406 97.462455 
 L 526.596406 97.462455 
-" clip-path="url(#pfde0d1b13d)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #4635b1; stroke-width: 1.4"/>
+" clip-path="url(#pfde0d1b13d)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #b16935; stroke-width: 1.4"/>
    </g>
    <g id="patch_3">
     <path d="M 43.360938 184.50125 
@@ -915,7 +915,7 @@ L 420.831562 31.2475
      <path d="M 404.831562 43.2475 
 L 412.831562 43.2475 
 L 420.831562 43.2475 
-" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #4635b1; stroke-width: 1.4"/>
+" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #b16935; stroke-width: 1.4"/>
     </g>
     <g id="text_20">
      <text style="font-size: 8px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="427.231562" y="46.0475" transform="rotate(-0 427.231562 46.0475)">식별한 시뮬레이터</text>

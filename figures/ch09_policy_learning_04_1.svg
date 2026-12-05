@@ -282,7 +282,7 @@ L 290.436001 33.025302
 L 299.660617 32.810587 
 L 308.885232 32.710013 
 L 318.109847 32.375511 
-" clip-path="url(#p2353be9315)" style="fill: none; stroke: #4635b1; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p2353be9315)" style="fill: none; stroke: #b16935; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_28">
     <path d="M 50.596005 199.444321 
@@ -358,7 +358,7 @@ z
      <path d="M 44.420313 35.2 
 L 52.420313 35.2 
 L 60.420313 35.2 
-" style="fill: none; stroke: #4635b1; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b16935; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_17">
      <text style="font-size: 8px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="66.820312" y="38" transform="rotate(-0 66.820312 38)">회차 최고</text>

@@ -553,7 +553,7 @@ L 325.567585 55.08
 L 327.34304 112.536 
 L 341.546676 112.536 
 L 341.546676 112.536 
-" clip-path="url(#p0ea50a5594)" style="fill: none; stroke: #4635b1; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p0ea50a5594)" style="fill: none; stroke: #b16935; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 43.270313 217.872 
@@ -610,7 +610,7 @@ L 69.370313 20.07
      <path d="M 51.370313 47.753437 
 L 60.370313 47.753437 
 L 69.370313 47.753437 
-" style="fill: none; stroke: #4635b1; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b16935; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_23">
      <text style="font-size: 9px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="76.570312" y="50.903437" transform="rotate(-0 76.570312 50.903437)">잡음 없음</text>

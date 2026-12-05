@@ -1458,7 +1458,7 @@ L 424.636172 59.354434
 L 426.463877 63.857929 
 L 426.768494 64.161502 
 L 426.768494 64.161502 
-" clip-path="url(#p8443a84ebe)" style="fill: none; stroke: #4635b1; stroke-opacity: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p8443a84ebe)" style="fill: none; stroke: #b16935; stroke-opacity: 0.8; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 43.270313 139.68 
@@ -1510,7 +1510,7 @@ L 193.941563 35.2
      <path d="M 256.726562 35.2 
 L 264.726562 35.2 
 L 272.726562 35.2 
-" style="fill: none; stroke: #4635b1; stroke-opacity: 0.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #b16935; stroke-opacity: 0.8; stroke-linecap: square"/>
     </g>
     <g id="text_7">
      <text style="font-size: 8px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="279.126562" y="38" transform="rotate(-0 279.126562 38)">센서 추정</text>

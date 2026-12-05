@@ -654,7 +654,7 @@ L 229.26179 224.425417
 L 231.481108 224.59712 
 L 415.684517 224.59712 
 L 415.684517 224.59712 
-" clip-path="url(#p4184e36ad9)" style="fill: none; stroke: #4635b1; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p4184e36ad9)" style="fill: none; stroke: #b16935; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 42.839063 233.16512 
@@ -730,7 +730,7 @@ L 308.254063 14.64
      <path d="M 383.932813 14.64 
 L 391.932813 14.64 
 L 399.932813 14.64 
-" style="fill: none; stroke: #4635b1; stroke-width: 2; stroke-linecap: square"/>
+" style="fill: none; stroke: #b16935; stroke-width: 2; stroke-linecap: square"/>
     </g>
     <g id="text_22">
      <text style="font-size: 8px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans'; text-anchor: start" x="406.332812" y="17.44" transform="rotate(-0 406.332812 17.44)">S4 (y=-24 mm)</text>

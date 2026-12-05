@@ -5,7 +5,7 @@
  * 장별 추가 스타일은 tools/guide/build_guides.py 의 <style>에서 관리한다.
  */
 
-/* 1. 색상·폭 변수 — STANDARD 2절 (#F1F2EE 바탕 · #4635B1 강조 · 본문 최대 1180px) */
+/* 1. 색상·폭 변수 — STANDARD 2절 (#F1F2EE 바탕 · #B16935 강조 · 본문 최대 1180px) */
 :root {
   --paper: #f1f2ee;
   --card: #fff;
@@ -13,8 +13,8 @@
   --ink-2: #4a4f5a;
   --ink-3: #676d78; /* 보조 글자: 바탕 #F1F2EE 대비 4.63:1 (WCAG AA 4.5:1, 이관 원본 #858b96은 3.0:1) */
   --line: #dddfd8;
-  --accent: #4635b1;
-  --soft: #edeafa;
+  --accent: #b16935;
+  --soft: #faf1ea;
   --yellow: #ffd24a;
   --maxw: 1180px;
 }
@@ -171,7 +171,7 @@ pre code {
 }
 .toc a:hover {
   color: var(--accent);
-  background: #efedf9;
+  background: #f9f2ed;
 }
 .course-nav-header {
   display: flex;
@@ -210,8 +210,8 @@ pre code {
   font-size: 0.8rem;
   font-weight: 700;
   color: #242535;
-  background: #f1f0f9;
-  border: 1px solid #e2dff0;
+  background: #f9f4f0;
+  border: 1px solid #f0e6df;
 }
 .course-chapters summary::-webkit-details-marker {
   display: none;
@@ -239,15 +239,15 @@ pre code {
   color: #4c4d5d;
 }
 .toc .course-ch-link[aria-current="page"] {
-  background: #e9e5fa;
-  color: #322384;
+  background: #faeee5;
+  color: #844b23;
   font-weight: 700;
   border-left-color: var(--accent);
 }
 .course-ch-num,
 .toc .n {
   font: 600 0.74rem "IBM Plex Mono", monospace;
-  color: #7962bd;
+  color: #c2875d;
   min-width: 34px;
   flex: none;
 }
@@ -266,7 +266,7 @@ pre code {
 }
 .toc .toc-sections a.active {
   color: var(--accent);
-  background: #f1effb;
+  background: #fbf4ef;
   border-left-color: var(--accent);
   font-weight: 600;
 }
@@ -372,7 +372,7 @@ pre code {
   background: var(--soft);
   border-left: 3px solid var(--accent);
   padding: 13px 16px;
-  color: #332c70;
+  color: #71482b;
 }
 .flow {
   display: grid;

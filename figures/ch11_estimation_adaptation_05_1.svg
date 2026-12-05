@@ -730,7 +730,7 @@ L 507.725791 102.237393
 L 509.966495 85.363585 
 L 512.196406 97.510511 
 L 512.196406 97.510511 
-" clip-path="url(#pd8f6147f38)" style="fill: none; stroke: #4635b1; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pd8f6147f38)" style="fill: none; stroke: #b16935; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_31">
     <path d="M -1 92.058976 
@@ -994,7 +994,7 @@ L 288.166562 23.04
      <path d="M 363.816562 23.04 
 L 371.816562 23.04 
 L 379.816562 23.04 
-" style="fill: none; stroke: #4635b1; stroke-width: 1.5; stroke-linecap: square"/>
+" style="fill: none; stroke: #b16935; stroke-width: 1.5; stroke-linecap: square"/>
     </g>
     <g id="text_18">
      <text style="font-size: 8px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="386.216562" y="25.84" transform="rotate(-0 386.216562 25.84)">칼만 필터 추정</text>

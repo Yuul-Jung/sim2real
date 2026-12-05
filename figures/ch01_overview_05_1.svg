@@ -792,7 +792,7 @@ L 202.244036 69.352568
 L 199.243103 64.836513 
 L 196.892247 61.627272 
 L 196.892247 61.627272 
-" clip-path="url(#p70ba7132cd)" style="fill: none; stroke: #4635b1; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p70ba7132cd)" style="fill: none; stroke: #b16935; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
     <path d="M 156.650561 222.55334 
@@ -953,7 +953,7 @@ L 224.750313 115.433813
      <path d="M 206.750313 129.61725 
 L 215.750313 129.61725 
 L 224.750313 129.61725 
-" style="fill: none; stroke: #4635b1; stroke-width: 1.8; stroke-linecap: square"/>
+" style="fill: none; stroke: #b16935; stroke-width: 1.8; stroke-linecap: square"/>
     </g>
     <g id="text_21">
      <text style="font-size: 9px; font-family: 'Noto Sans CJK KR', 'DejaVu Sans', 'Noto Sans CJK JP'; text-anchor: start" x="231.950312" y="132.76725" transform="rotate(-0 231.950312 132.76725)">시뮬레이터</text>
